@@ -10,6 +10,12 @@ It uses mock data, sample business scenarios, and synthetic insurance/applicatio
 
 The project is designed to demonstrate applied AI, business analytics, document review, and human-in-the-loop workflow design.
 
+## Ownership
+
+Copyright (c) 2026 Tondie-HSPI. All rights reserved.
+
+This repository is shared publicly so it can be viewed as a portfolio sample. No license is granted to copy, modify, distribute or reuse the code, documentation or design, in whole or in part, without written permission.
+
 ## Business Problem
 
 Business, insurance, compliance, and service teams often need to turn intake notes, emails, contracts, COI requests, and application forms into accurate review packets. The work is repetitive but judgment-heavy: reviewers must identify what the request is asking for, extract important requirements, check what is missing, flag complex wording, and prepare the next action.
